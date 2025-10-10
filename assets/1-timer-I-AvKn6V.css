@@ -1,0 +1,1 @@
+.picker-row{display:flex;gap:12px;align-items:center;max-width:520px;margin:32px auto}.timer{display:flex;justify-content:center;gap:24px;margin-top:24px}.field{display:flex;flex-direction:column;align-items:center;min-width:70px}.value{font-size:32px;font-weight:700}.label{text-transform:uppercase;font-size:12px;color:#555;letter-spacing:.06em}
