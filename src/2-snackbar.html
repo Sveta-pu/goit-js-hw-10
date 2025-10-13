@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Snackbar</title>
     <link rel="stylesheet" href="./css/back-link.css" />
-  </head>
+       <link rel="stylesheet" href="./css/snackbar.css">
+
   <body>
     <main>
       <a class="back-link" href="./index.html">Go back</a>
@@ -16,6 +17,28 @@
           <span class="main-title-gradient">Snackbar</span>
         </h1>
       </div>
+    <form class="form">
+  <label>
+    Delay (ms)
+    <input type="number" name="delay" required />
+  </label>
+
+  <fieldset>
+    <legend>State</legend>
+    <label>
+      <input type="radio" name="state" value="fulfilled" required />
+      Fulfilled
+    </label>
+    <label>
+      <input type="radio" name="state" value="rejected" required />
+      Rejected
+    </label>
+  </fieldset>
+
+  <button type="submit">Create notification</button>
+</form>
+
+      <script type="module" src="./js/2-snackbar.js"></script>
     </main>
   </body>
 </html>
